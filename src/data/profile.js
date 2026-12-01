@@ -9,9 +9,8 @@ export const profile = {
   githubUrl: 'https://github.com/AkramFahim7',
   linkedinUrl: 'https://www.linkedin.com/in/akram-fahim-b93bb6377/',
   resumeUrl: '/resume.pdf',
-  // To use a real photo later, place your image in public/images/profile.jpg
-  // and update this value to '/images/profile.jpg'.
-  profileImage: null,
+  // Profile portrait located in public/images/profile.jpg
+  profileImage: '/images/profile.jpg',
 
   hero: {
     availabilityBadge: 'Open to Software Engineering Internships & Freelance Projects',

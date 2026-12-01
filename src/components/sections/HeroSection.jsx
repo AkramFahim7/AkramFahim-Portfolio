@@ -132,14 +132,14 @@ export default function HeroSection() {
             className="lg:col-span-5"
           >
             <div className="rounded-2xl border border-[#26352C] bg-[#111915] p-5 shadow-2xl shadow-black/40 sm:p-6">
-              {/* Profile Portrait Placeholder / Swappable Image Slot */}
+              {/* Profile Portrait */}
               <div className="flex items-center gap-4 border-b border-[#26352C] pb-5">
-                <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-[#26352C] bg-[#151F19]">
+                <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl border border-[#10B981]/40 bg-[#151F19]">
                   {profile.profileImage ? (
                     <img
                       src={profile.profileImage}
                       alt={`${profile.name} — ${profile.title}`}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-cover object-top"
                     />
                   ) : (
                     <div
